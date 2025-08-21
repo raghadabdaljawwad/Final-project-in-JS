@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Training",
+    "balls": [
+      { "x": 120, "y": -40, "speed": 2.0, "radius": 16 },
+      { "x": 300, "y": -140, "speed": 1.6, "radius": 18 },
+      { "x": 520, "y": -260, "speed": 1.9, "radius": 14 }
+    ],
+    "powerups": [
+      { "x": 220, "y": -200, "type": "rapid" }
+    ]
+  },
+  {
+    "name": "Rush",
+    "balls": [
+      { "x": 80, "y": -40, "speed": 2.3, "radius": 16 },
+      { "x": 250, "y": -160, "speed": 2.5, "radius": 18 },
+      { "x": 420, "y": -260, "speed": 2.7, "radius": 14 },
+      { "x": 640, "y": -340, "speed": 2.1, "radius": 20 }
+    ],
+    "powerups": [
+      { "x": 360, "y": -300, "type": "shield" }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+:root { --bg:#0b0b10; --panel:#12121a; --text:#ffffff; --accent:#23d5ab; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, Arial; background: radial-gradient(ellipse at top, #0d1524, #090a0f);
+  color: var(--text); display: grid; place-items: center; min-height: 100vh; gap: 12px;
+}
+canvas { background: #0c0f17; border: 2px solid #2b2f43; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.hud { display: flex; gap: 24px; background: rgba(0,0,0,.3); padding: 8px 14px; border-radius: 999px; border:1px solid #2b2f43 }
+.hud span { color: var(--accent); font-weight: 700; }
+.overlay {
+  position: fixed; inset: 0; display: grid; place-items: center; backdrop-filter: blur(4px);
+  background: rgba(6, 8, 12, .6); visibility: hidden; opacity: 0; transition: .25s;
+}
+.overlay.show { visibility: visible; opacity: 1; }
+.card {
+  width: min(420px, 92vw); background: var(--panel); border:1px solid #2b2f43; border-radius: 16px;
+  padding: 24px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,.45);
+}
+button {
+  appearance: none; border: 0; padding: 10px 18px; border-radius: 12px; cursor: pointer;
+  background: linear-gradient(135deg, #23a6d5, #23d5ab); color: #001014; font-weight: 700;
+}
+button:hover { filter: brightness(1.05); }

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Star Runner — Arcade Shooter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style5.css" />
+</head>
+<body>
+  <div id="hud" class="hud">
+    <div>Score: <span id="score">0</span></div>
+    <div>High Score: <span id="highScore">0</span></div>
+    <div>Level: <span id="level">1</span></div>
+  </div>
+
+  <canvas id="game" width="800" height="500" aria-label="Star Runner Game"></canvas>
+
+  <div id="overlay" class="overlay show">
+    <div class="card">
+      <h1>Star Runner</h1>
+      <p>Arrow ◀ ▶ للتحرك — Space لإطلاق النار</p>
+      <p>إذا اصطدمت بأي كرة → Game Over</p>
+      <button id="btnStart">Start</button>
+    </div>
+  </div>
+
+  <div id="gameover" class="overlay">
+    <div class="card">
+      <h2>Game Over</h2>
+      <p>Your Score: <span id="finalScore">0</span></p>
+      <p>High Score: <span id="finalHigh">0</span></p>
+      <button id="btnRestart">Restart</button>
+    </div>
+  </div>
+
+  <script type="module" src="./js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+
+.bg-gradient {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+.calculator {
+  width: 340px;
+  background: #fff;
+  border-radius: 25px;
+}
+
+
+.display-input {
+  height: 70px;
+  font-size: 2rem;
+  border-radius: 15px;
+  background: #f8f9fa;
+  box-shadow: inset 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.calc-btn {
+  width: 100%;
+  height: 65px;
+  font-size: 1.4rem;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: 0.2s;
+}
+
+.calc-btn:active {
+  transform: scale(0.92);
+}
